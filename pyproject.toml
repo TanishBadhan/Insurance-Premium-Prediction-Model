@@ -1,12 +1,8 @@
-
 [project]
 name = "insurance-premium-prediction-model"
 version = "0.1.0"
 description = "Insurance premium category prediction application using FastAPI and Streamlit"
 readme = "README.md"
-authors = [
-    { name = "Tanish Badhan", email = "tanish070000@gmail.com" }
-]
 requires-python = ">=3.13,<3.14"
 dependencies = [
     "fastapi[standard]>=0.168.1",
