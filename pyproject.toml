@@ -1,7 +1,8 @@
+
 [project]
 name = "insurance-premium-prediction-model"
 version = "0.1.0"
-description = "Add your description here"
+description = "Insurance premium category prediction application using FastAPI and Streamlit"
 readme = "README.md"
 authors = [
     { name = "Tanish Badhan", email = "tanish070000@gmail.com" }
